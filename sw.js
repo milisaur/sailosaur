@@ -1,4 +1,4 @@
-const CACHE = "sailosaur-v2";
+const CACHE = "sailosaur-v3";
 const ASSETS = [
   "./",
   "./index.html",
